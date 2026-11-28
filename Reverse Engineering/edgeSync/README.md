@@ -163,7 +163,7 @@ uint32_t keygen(uint32_t seed) {      // called as keygen(0xDEADBEEF)
 
 Two decompilation details are worth calling out, because they are classic Ghidra-reading traps:
 
-- The assembly `lea eax,[rdi-0x61c88647]` looks like a subtraction, but `-0x61c88647` is the same 32-bit value as `+0x9E3779B9`. Reading `lea` as arithmetic (not a memory access) is a standard idiom ([x86 `lea` as add](https://www.felixcloutier.com/x86/lea)).
+- The assembly `lea eax,[rdi-0x61c88647]` looks like a subtraction, but `-0x61c88647` is the same 32-bit value as `+0x9E3779B9`. Reading `lea` as arithmetic (not a memory access) is a standard idiom ([x86 `lea` as add]((https://ratfactor.com/cards/lea))).
 - The rotate appears in the decompiler as a shift-or pair; recognising `rol`/`ror` from `(x << n) | (x >> (32-n))` is routine ([bit-rotation reference](https://en.wikipedia.org/wiki/Circular_shift)).
 
 The four round constants are **nothing-up-my-sleeve numbers**, which is a strong tell that this is a bespoke mixer rather than a standard cipher. Some examples of constants present in well known ciphers are as follows:
