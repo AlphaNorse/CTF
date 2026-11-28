@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/35535148/README.md)
 # edgesync CTF — Reverse-Engineering Writeup (Ghidra + Linux Tools)
 
-Nov 27, 2026 · @Ayden
+Nov 27, 2026 · @AlphaNorse
 
 ## Challenge overview
 
